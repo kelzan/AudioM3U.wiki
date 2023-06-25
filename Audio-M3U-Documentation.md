@@ -9,6 +9,10 @@ The following is an example of a book details panel within Calibre showing addit
 
 <img width="364" alt="Book Details" src="https://github.com/kelzan/AudioM3U/assets/6321280/161e1688-9bd5-4ca1-b3bd-1b64149013d0">
 
+# Importing Metadata
+
+<img width="290" alt="import metadata" src="https://github.com/kelzan/AudioM3U/assets/6321280/e8d61324-93f8-4eca-a9a4-41111d3cde74">
+
 # Configuration
 
 Initially the Audio M3U plugin is ready to import and export title, author and book cover artwork between the audio files and the Calibre database. To take advantage of additional fields, they must be first enabled within the configuration menu, and assigned a custom column so that the plugin knows where to store the data. Custom columns can be added from Calibre's "Preferences->Add your columns" dialog. In order for a custom column to be useable to the plugin, it also has to be of the correct format. Different fields require different formats, as described below. If your columns are not set up correctly, the plugin will warn you and prevent you from importing or exporting metadata.
