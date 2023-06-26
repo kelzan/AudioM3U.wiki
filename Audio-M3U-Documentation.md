@@ -1,3 +1,5 @@
+**WORK IN PROGRESS, Sorry, documentation not yet complete.**
+
 # Overview
 The Audio M3U plugin is intended to allow you to easily maintain a library of audiobooks within Calibre. It supports MP3, M4A and M4B formats, and works by using a playlist file (M3U) as the 'format' of the book.
 
